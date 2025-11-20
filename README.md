@@ -83,7 +83,7 @@ JeevanCare is a full-fledged web application designed to streamline the process 
 ```bash
 # Clone the repository
 git clone https://github.com/Ricky-saha/Minor-Project
-cd jeevancare
+cd Minor-Project
 
 # Install backend dependencies
 cd backend
