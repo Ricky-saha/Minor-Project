@@ -1,0 +1,24 @@
+1-YEAR READMISSION MODEL FEATURES
+======================================================================
+
+  1. Patient_ID
+  2. Age
+  3. Gender
+  4. Ethnicity
+  5. Length_of_Stay
+  6. Previous_Admissions
+  7. Discharge_Disposition
+  8. Pulse
+  9. Temperature
+ 10. Heart_Rate
+ 11. Systolic_BP
+ 12. Diastolic_BP
+ 13. Respiratory_Rate
+ 14. BUN
+ 15. Creatinine
+ 16. Sodium
+ 17. Hemoglobin
+ 18. NT_proBNP
+ 19. Ejection_Fraction
+ 20. Readmission_30Days
+ 21. Readmission_60Days
